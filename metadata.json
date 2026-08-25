@@ -1,0 +1,6 @@
+{
+  "name": "Thaharah Tug of War",
+  "description": "Game edukasi interaktif Fikih Bab Thaharah (Bersuci) untuk siswa SMP bertema Tarik Tambang 2 Pemain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
